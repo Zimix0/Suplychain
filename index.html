@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>供应链与采购看板</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5bea'/%3E%3Cpath d='M10 21V11l6-3 6 3v10l-6 3z' fill='none' stroke='white' stroke-width='1.6'/%3E%3Cpath d='M10 11l6 3 6-3M16 14v10' stroke='white' stroke-width='1.6' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261126m" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">SC</div>
+        <div class="brand-text">
+          <strong>供应链采购看板</strong>
+          <span>具身智能 · 辅助工具</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav"></nav>
+
+      <div class="sidebar-note">
+        <p>数据来源</p>
+        <strong id="data-source">示例数据</strong>
+        <span id="data-updated">—</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-text">
+          <h1 id="page-title">总览</h1>
+          <p class="muted" id="page-desc"></p>
+        </div>
+        <div class="topbar-actions">
+          <div class="topbar-meta">
+            <span class="pulse"></span>
+            <span id="today-label"></span>
+          </div>
+          <a class="btn btn-screen" href="#/screen" id="btn-screen">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="10" rx="1.6"/><path d="M7 17h6M10 14v3"/></svg>
+            大屏模式
+          </a>
+          <div class="user-chip">
+            <span class="avatar" id="user-avatar">周</span>
+            <span class="user-text">
+              <strong id="user-name">周宁</strong>
+              <em id="user-role">负责人</em>
+            </span>
+            <select id="user-switch" aria-label="切换身份"></select>
+          </div>
+        </div>
+      </header>
+      <section class="view" id="view"></section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js?v=20261126m"></script>
+  <script src="js/charts.js?v=20261126m"></script>
+  <script src="js/screen.js?v=20261126m"></script>
+  <script src="js/app.js?v=20261126m"></script>
+</body>
+</html>
